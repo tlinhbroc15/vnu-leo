@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Default permissions for VNU LEO Router Console",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

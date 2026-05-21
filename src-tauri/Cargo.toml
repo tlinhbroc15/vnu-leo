@@ -1,0 +1,18 @@
+[package]
+name = "vnu-leo-router-console"
+version = "0.1.0"
+description = "VNU LEO Router Console"
+authors = ["VNU LEO"]
+edition = "2021"
+
+[lib]
+name = "vnu_leo_router_console_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
